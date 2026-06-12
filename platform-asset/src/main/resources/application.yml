@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: platform-asset
+  profiles:
+    include: common
+
+server:
+  port: 8082

@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: platform-graph
+  profiles:
+    include: common
+
+server:
+  port: 8084

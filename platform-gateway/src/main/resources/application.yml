@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: platform-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: ingestion
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/tenants/**,/api/projects/**,/api/projects/*/datasources/**
+        - id: asset
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/projects/*/metadata/**,/api/projects/*/lineage/**,/api/projects/*/glossary/**
+        - id: ontology
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/projects/*/ontology/**
+        - id: graph
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/projects/*/graph/**
+
+server:
+  port: 8080

@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: platform-ontology
+  profiles:
+    include: common
+
+server:
+  port: 8083

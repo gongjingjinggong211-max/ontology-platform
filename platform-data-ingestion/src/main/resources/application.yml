@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: platform-data-ingestion
+  profiles:
+    include: common
+
+server:
+  port: 8081
+
+logging:
+  level:
+    com.ontology: DEBUG
